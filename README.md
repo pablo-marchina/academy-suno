@@ -1,3 +1,15 @@
+# Suno Case — Evidence-Grounded Financial AI
+
+Inteli Academy case exploring evidence-grounded financial content generation with source provenance, factuality checks, structured outputs and quantitative evaluation.
+
+**Research and engineering focus:** document ingestion, model/provider comparisons, evaluation-driven development, workflow orchestration, traceability and controlled repair.
+
+**Status:** consult the canonical project state and production contract. Planned architecture and experimental evidence are distinct from deployed, validated capabilities; production readiness is not claimed here.
+
+**Technical reading:** [start here](START_HERE.md) · [decision research gate](SYSTEM/DECISION_RESEARCH_GATE.md) · [production contract](SYSTEM/PRODUCTION_CONTRACT.md).
+
+---
+
 # Academy Suno
 
 Repositório canônico do case Academy Suno e do ciclo de evolução para um produto real multiusuário, quantitativo/eval-driven, adaptativo onde seguro e observável ponta a ponta.
