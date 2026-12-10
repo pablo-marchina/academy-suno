@@ -8,6 +8,28 @@ Inteli Academy case exploring evidence-grounded financial content generation wit
 
 **Technical reading:** [start here](START_HERE.md) · [decision research gate](SYSTEM/DECISION_RESEARCH_GATE.md) · [production contract](SYSTEM/PRODUCTION_CONTRACT.md).
 
+## Evidence, evaluation and demonstration
+
+```mermaid
+flowchart LR
+ A[Financial sources] --> B[Provenance and content contract]
+ B --> C[Grounded generation]
+ C --> D[Deterministic and semantic evaluation]
+ D --> E[Repair or reject]
+```
+
+The documented design separates accepted historical demo evidence from production readiness and research decisions.
+
+- [Original final demo video](artifacts/submission/final-demo.mp4)
+- [Video provenance and SHA-256](artifacts/submission/FINAL_DEMO_PROVENANCE.md)
+- [Frozen demo artifact description](docs/submission/FINAL_DEMO_ARTIFACT.md)
+- [Production decision contract](SYSTEM/PRODUCTION_CONTRACT.md)
+
+The repository records the accepted demo as an exact 1,388,430-byte MP4 preserved from an Actions artifact. It does not satisfy independent human calibration or real-provider evidence gates by itself.
+
+[Technical case study](https://pablo-marchina.github.io/case-studies.html#suno).
+
+
 ---
 
 # Academy Suno
